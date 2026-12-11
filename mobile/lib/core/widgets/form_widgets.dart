@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../app/shells/theme.dart';
-
+import '../../app/theme.dart';
 /// The main button of a form. While [busy] is true it shows a small spinner
 /// and ignores taps, so the user can't submit the same thing twice.
 class BusyButton extends StatelessWidget {
