@@ -4,12 +4,13 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// Architecture test (proposal §6.8 and §7.3).
 ///
-/// Every file inside lib/features/<feature>/domain/ must be plain Dart.
-/// If any of them imports Flutter, Firebase or Riverpod, this test fails
+/// Every file inside `lib/features/<feature>/domain/` must be plain Dart./// If any of them imports Flutter, Firebase or Riverpod, this test fails
 /// and lists the file and the line, so the mistake is caught immediately.
 void main() {
-  const forbiddenImports = [
+    const forbiddenImports = [
     'package:flutter/',
+    'package:material_ui',
+    'package:cupertino_ui',
     'package:flutter_riverpod',
     'package:riverpod',
     'package:cloud_firestore',
