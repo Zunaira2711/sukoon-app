@@ -10,6 +10,4 @@ backend/*-debug.log
 backend/demo-data/
 *.env
 
-# Firebase config for a real project (never commit)
-mobile/android/app/google-services.json
-mobile/lib/firebase_options.dart
+
